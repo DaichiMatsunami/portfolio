@@ -84,8 +84,9 @@ p {
     --small: clamp(0.406rem, 0.296rem + 0.47vw, 0.75rem);
     --bRadius40: 2vw;
     --bRadius20: 1vw;
-    --textBlk: #25272a;
-    --textWht: rgb(244, 244, 244);
+    --textBlk: #242629;
+    --textWht: #f4f4f4;
+    --blk:#333;
 }
 
 .bg-black {
